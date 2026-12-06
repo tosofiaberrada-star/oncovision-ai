@@ -1,0 +1,13 @@
+:root {
+    --bg-app: #0B0F19;
+    --bg-surface: #111827;
+    --bg-surface-elevated: #1E293B;
+    --border-subtle: #1E293B;
+    --text-primary: #F9FAFB;
+    --text-secondary: #94A3B8;
+    --accent-primary: #38BDF8;
+    --color-tumor: #EF4444;
+    --color-til: #10B981;
+    --color-stroma: #3B82F6;
+    --radius-card: 8px;
+}

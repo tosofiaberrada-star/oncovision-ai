@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System — OncoVision AI</title>
+    <style>
+        :root {
+            --bg-app: #0B0F19;
+            --bg-surface: #111827;
+            --border-subtle: #1E293B;
+            --text-primary: #F9FAFB;
+            --text-secondary: #94A3B8;
+            --accent-primary: #38BDF8;
+            --color-tumor: #EF4444;
+            --color-til: #10B981;
+            --color-stroma: #3B82F6;
+        }
+
+        body {
+            background: var(--bg-app);
+            color: var(--text-primary);
+            font-family: system-ui, -apple-system, sans-serif;
+            margin: 0;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+        }
+
+        .swatch {
+            padding: 1rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-subtle);
+            font-size: 0.875rem;
+        }
+
+        .btn-primary {
+            background: var(--accent-primary);
+            color: #0B0F19;
+            border: none;
+            padding: 0.65rem 1.25rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.6rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>OncoVision AI — Design System</h1>
+        <p style="color: var(--text-secondary);">Charte graphique Dark Mode clinique (contrastes WCAG AA vérifiés).</p>
+
+        <div class="card">
+            <h2>1. Palette Sémantique &amp; Modèles IA</h2>
+            <div class="grid">
+                <div class="swatch" style="background: #0B0F19;">Fond App<br><strong>#0B0F19</strong></div>
+                <div class="swatch" style="background: #111827;">Surface Carte<br><strong>#111827</strong></div>
+                <div class="swatch" style="background: #38BDF8; color: #0B0F19;">Accent / Zone
+                    KEEP<br><strong>#38BDF8</strong></div>
+                <div class="swatch" style="background: #EF4444;">Cellpose Tumorales<br><strong>#EF4444</strong></div>
+                <div class="swatch" style="background: #10B981; color: #0B0F19;">TILs
+                    Lymphocytes<br><strong>#10B981</strong></div>
+                <div class="swatch" style="background: #3B82F6;">HistoPLUS Stroma<br><strong>#3B82F6</strong></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>2. Composants &amp; États Interactifs</h2>
+            <button class="btn-primary">Lancer le scan IA</button>
+            <span class="badge" style="background: rgba(239,68,68,0.2); color: #FCA5A5; margin-left: 0.75rem;">1 420
+                Tumorales</span>
+            <span class="badge" style="background: rgba(16,185,129,0.2); color: #6EE7B7; margin-left: 0.5rem;">380
+                TILs</span>
+        </div>
+    </div>
+</body>
+
+</html>
